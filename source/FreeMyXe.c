@@ -801,4 +801,9 @@ void __cdecl main()
     {
         XLaunchNewImage(FMX_DASH_PATH_2, 0);
     }
+    else
+    {
+        // nothing of our own to start, so return to the stock dashboard
+        XLaunchNewImage(XLAUNCH_KEYWORD_DASH, 0);
+    }
 }
